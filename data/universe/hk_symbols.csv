@@ -141,7 +141,7 @@ stock_code,symbol,name,category,sub_category,currency
 0165,0165.HK,CHINA EB LTD,Equity,Equity Securities (Main Board),HKD
 0166,0166.HK,NEW TIMES CORP,Equity,Equity Securities (Main Board),HKD
 0167,0167.HK,IDT INT'L,Equity,Equity Securities (Main Board),HKD
-0168,0168.HK,TSINGTAO BR-500,Equity,Equity Securities (Main Board),HKD
+0168,0168.HK,TSINGTAO BREW,Equity,Equity Securities (Main Board),HKD
 0169,0169.HK,WANDA HOTEL DEV,Equity,Equity Securities (Main Board),HKD
 0171,0171.HK,SILVER GRANT,Equity,Equity Securities (Main Board),HKD
 0173,0173.HK,K. WAH INT'L,Equity,Equity Securities (Main Board),HKD
@@ -192,7 +192,6 @@ stock_code,symbol,name,category,sub_category,currency
 0227,0227.HK,FIRST SHANGHAI,Equity,Equity Securities (Main Board),HKD
 0228,0228.HK,CHINA ENERGY,Equity,Equity Securities (Main Board),HKD
 0229,0229.HK,RAYMOND IND,Equity,Equity Securities (Main Board),HKD
-0232,0232.HK,CON AERO TECH,Equity,Equity Securities (Main Board),HKD
 0234,0234.HK,NEW CENTURY GP,Equity,Equity Securities (Main Board),HKD
 0235,0235.HK,CSC HOLDINGS,Equity,Equity Securities (Main Board),HKD
 0236,0236.HK,SAN MIGUEL HK,Equity,Equity Securities (Main Board),HKD
@@ -232,7 +231,6 @@ stock_code,symbol,name,category,sub_category,currency
 0279,0279.HK,ARTA TECHFIN,Equity,Equity Securities (Main Board),HKD
 0280,0280.HK,KING FOOK HOLD,Equity,Equity Securities (Main Board),HKD
 0285,0285.HK,BYD ELECTRONIC,Equity,Equity Securities (Main Board),HKD
-0286,0286.HK,AIDIGONG,Equity,Equity Securities (Main Board),HKD
 0287,0287.HK,WINFAIR INV,Equity,Equity Securities (Main Board),HKD
 0288,0288.HK,WH GROUP,Equity,Equity Securities (Main Board),HKD
 0289,0289.HK,WING ON CO,Equity,Equity Securities (Main Board),HKD
@@ -298,7 +296,6 @@ stock_code,symbol,name,category,sub_category,currency
 0358,0358.HK,JIANGXI COPPER,Equity,Equity Securities (Main Board),HKD
 0360,0360.HK,NEW FOCUS AUTO,Equity,Equity Securities (Main Board),HKD
 0361,0361.HK,HANFORT DEV H,Equity,Equity Securities (Main Board),HKD
-0362,0362.HK,C ZENITH CHEM,Equity,Equity Securities (Main Board),HKD
 0363,0363.HK,SHANGHAI IND H,Equity,Equity Securities (Main Board),HKD
 0365,0365.HK,SINO ICT,Equity,Equity Securities (Main Board),HKD
 0366,0366.HK,LUKS GROUP (VN),Equity,Equity Securities (Main Board),HKD
@@ -344,7 +341,7 @@ stock_code,symbol,name,category,sub_category,currency
 0413,0413.HK,SC HOLDINGS,Equity,Equity Securities (Main Board),HKD
 0417,0417.HK,TSE SUI LUEN,Equity,Equity Securities (Main Board),HKD
 0418,0418.HK,FOUNDER HOLD,Equity,Equity Securities (Main Board),HKD
-0419,0419.HK,HONY MEDIA,Equity,Equity Securities (Main Board),HKD
+0419,0419.HK,AIROBO PLATFORM,Equity,Equity Securities (Main Board),HKD
 0420,0420.HK,FOUNTAIN SET,Equity,Equity Securities (Main Board),HKD
 0422,0422.HK,VMEP HOLDINGS,Equity,Equity Securities (Main Board),HKD
 0423,0423.HK,HKET HOLDINGS,Equity,Equity Securities (Main Board),HKD
@@ -507,7 +504,7 @@ stock_code,symbol,name,category,sub_category,currency
 0646,0646.HK,CHINA ENV TEC,Equity,Equity Securities (Main Board),HKD
 0648,0648.HK,SOFTMEDX,Equity,Equity Securities (Main Board),HKD
 0650,0650.HK,PRODUCTIVE TECH,Equity,Equity Securities (Main Board),HKD
-0653,0653.HK,BONJOUR H-NEW,Equity,Equity Securities (Main Board),HKD
+0653,0653.HK,BONJOUR HOLD,Equity,Equity Securities (Main Board),HKD
 0655,0655.HK,HK CHINESE LTD,Equity,Equity Securities (Main Board),HKD
 0656,0656.HK,FOSUN INTL,Equity,Equity Securities (Main Board),HKD
 0657,0657.HK,G-VISION INT'L,Equity,Equity Securities (Main Board),HKD
@@ -549,7 +546,6 @@ stock_code,symbol,name,category,sub_category,currency
 0699,0699.HK,JOYSON ELEC,Equity,Equity Securities (Main Board),HKD
 0700,0700.HK,TENCENT,Equity,Equity Securities (Main Board),HKD
 0701,0701.HK,CNT GROUP,Equity,Equity Securities (Main Board),HKD
-0702,0702.HK,SINO OIL & GAS,Equity,Equity Securities (Main Board),HKD
 0703,0703.HK,FUTURE BRIGHT,Equity,Equity Securities (Main Board),HKD
 0704,0704.HK,HUSCOKE HLDGS,Equity,Equity Securities (Main Board),HKD
 0707,0707.HK,ATV HOLDINGS,Equity,Equity Securities (Main Board),HKD
@@ -571,7 +567,7 @@ stock_code,symbol,name,category,sub_category,currency
 0726,0726.HK,DIT GROUP,Equity,Equity Securities (Main Board),HKD
 0727,0727.HK,SINOPROS CORP,Equity,Equity Securities (Main Board),HKD
 0728,0728.HK,CHINA TELECOM,Equity,Equity Securities (Main Board),HKD
-0730,0730.HK,CAPITAL IND-NEW,Equity,Equity Securities (Main Board),HKD
+0730,0730.HK,CAPITAL IND FIN,Equity,Equity Securities (Main Board),HKD
 0731,0731.HK,C&D NEWIN,Equity,Equity Securities (Main Board),HKD
 0732,0732.HK,TRULY INT'L,Equity,Equity Securities (Main Board),HKD
 0733,0733.HK,HOPEFLUENT,Equity,Equity Securities (Main Board),HKD
@@ -699,7 +695,7 @@ stock_code,symbol,name,category,sub_category,currency
 0905,0905.HK,WALNUT CAP,Equity,Investment Companies,HKD
 0907,0907.HK,ELEGANCEOPTICAL,Equity,Equity Securities (Main Board),HKD
 0909,0909.HK,MING YUAN CLOUD,Equity,Equity Securities (Main Board),HKD
-0910,0910.HK,CHINA SANDI,Equity,Equity Securities (Main Board),HKD
+0910,0910.HK,CHINA SANDI-NEW,Equity,Equity Securities (Main Board),HKD
 0911,0911.HK,QIANHAI HEALTH,Equity,Equity Securities (Main Board),HKD
 0912,0912.HK,SUGA INT'L,Equity,Equity Securities (Main Board),HKD
 0913,0913.HK,HARBOUR DIGITAL,Equity,Investment Companies,HKD
@@ -712,10 +708,9 @@ stock_code,symbol,name,category,sub_category,currency
 0921,0921.HK,HISENSE HA,Equity,Equity Securities (Main Board),HKD
 0922,0922.HK,ANXIANYUAN CH,Equity,Equity Securities (Main Board),HKD
 0923,0923.HK,IWS,Equity,Equity Securities (Main Board),HKD
-0924,0924.HK,KHOON GROUP,Equity,Equity Securities (Main Board),HKD
 0926,0926.HK,BESUNYEN,Equity,Equity Securities (Main Board),HKD
 0927,0927.HK,FUJIKON IND,Equity,Equity Securities (Main Board),HKD
-0928,0928.HK,KING INTL INV,Equity,Equity Securities (Main Board),HKD
+0928,0928.HK,KING INTL-NEW,Equity,Equity Securities (Main Board),HKD
 0929,0929.HK,IPE GROUP,Equity,Equity Securities (Main Board),HKD
 0931,0931.HK,CHINA HK POWER,Equity,Equity Securities (Main Board),HKD
 0932,0932.HK,SHUNTEN INTL,Equity,Equity Securities (Main Board),HKD
@@ -908,7 +903,7 @@ stock_code,symbol,name,category,sub_category,currency
 1191,1191.HK,CREALIGHTS,Equity,Equity Securities (Main Board),HKD
 1193,1193.HK,CHINA RES GAS,Equity,Equity Securities (Main Board),HKD
 1195,1195.HK,KINGWELL GROUP,Equity,Equity Securities (Main Board),HKD
-1196,1196.HK,REALORD TEC-NEW,Equity,Equity Securities (Main Board),HKD
+1196,1196.HK,REALORD TECH,Equity,Equity Securities (Main Board),HKD
 1198,1198.HK,ROYALE HOME,Equity,Equity Securities (Main Board),HKD
 1199,1199.HK,COSCO SHIP PORT,Equity,Equity Securities (Main Board),HKD
 1200,1200.HK,MIDLAND HOLDING,Equity,Equity Securities (Main Board),HKD
@@ -955,6 +950,7 @@ stock_code,symbol,name,category,sub_category,currency
 1252,1252.HK,CHINA TIANRUI,Equity,Equity Securities (Main Board),HKD
 1253,1253.HK,GREEN BROAD,Equity,Equity Securities (Main Board),HKD
 1255,1255.HK,TATA HEALTH,Equity,Equity Securities (Main Board),HKD
+1256,1256.HK,ESWIN COMPUTING,Equity,Equity Securities (Main Board),HKD
 1257,1257.HK,CEB GREENTECH,Equity,Equity Securities (Main Board),HKD
 1258,1258.HK,CHINFMINING,Equity,Equity Securities (Main Board),HKD
 1259,1259.HK,PROSPER FUTURE,Equity,Equity Securities (Main Board),HKD
@@ -1149,7 +1145,7 @@ stock_code,symbol,name,category,sub_category,currency
 1545,1545.HK,DESIGN CAPITAL,Equity,Equity Securities (Main Board),HKD
 1546,1546.HK,THELLOY DEV,Equity,Equity Securities (Main Board),HKD
 1547,1547.HK,IBI GROUP HLDGS,Equity,Equity Securities (Main Board),HKD
-1548,1548.HK,GENSCRIPT BIO,Equity,Equity Securities (Main Board),HKD
+1548,1548.HK,GENSCRIPT B-1K,Equity,Equity Securities (Main Board),HKD
 1549,1549.HK,EVER HARVEST GP,Equity,Equity Securities (Main Board),HKD
 1551,1551.HK,GRCB,Equity,Equity Securities (Main Board),HKD
 1552,1552.HK,BHCC HOLDING,Equity,Equity Securities (Main Board),HKD
@@ -1158,7 +1154,7 @@ stock_code,symbol,name,category,sub_category,currency
 1556,1556.HK,CHINNEY KW,Equity,Equity Securities (Main Board),HKD
 1557,1557.HK,K.H. GP HLDGS,Equity,Equity Securities (Main Board),HKD
 1559,1559.HK,KWAN ON HLDGS,Equity,Equity Securities (Main Board),HKD
-1560,1560.HK,STAR GROUP ASIA,Equity,Equity Securities (Main Board),HKD
+1560,1560.HK,STAR GROUP-NEW,Equity,Equity Securities (Main Board),HKD
 1561,1561.HK,PAN ASIA DATA H,Equity,Equity Securities (Main Board),HKD
 1563,1563.HK,ALLI INTL ED LE,Equity,Equity Securities (Main Board),HKD
 1565,1565.HK,VIRSCEND EDU,Equity,Equity Securities (Main Board),HKD
@@ -1186,7 +1182,6 @@ stock_code,symbol,name,category,sub_category,currency
 1593,1593.HK,CHEN LIN EDU,Equity,Equity Securities (Main Board),HKD
 1596,1596.HK,YICHEN IND,Equity,Equity Securities (Main Board),HKD
 1597,1597.HK,NATURE ENERGY T,Equity,Equity Securities (Main Board),HKD
-1598,1598.HK,21CENTURY EDU,Equity,Equity Securities (Main Board),HKD
 1599,1599.HK,UCD,Equity,Equity Securities (Main Board),HKD
 1600,1600.HK,TIAN LUN GAS,Equity,Equity Securities (Main Board),HKD
 1601,1601.HK,ZGC TEC LEASING,Equity,Equity Securities (Main Board),HKD
@@ -1228,7 +1223,7 @@ stock_code,symbol,name,category,sub_category,currency
 1653,1653.HK,MOS HOUSE,Equity,Equity Securities (Main Board),HKD
 1655,1655.HK,OKURA HOLDINGS,Equity,Equity Securities (Main Board),HKD
 1656,1656.HK,ISDN HOLDINGS,Equity,Equity Securities (Main Board),HKD
-1657,1657.HK,SG GROUP HLDGS,Equity,Equity Securities (Main Board),HKD
+1657,1657.HK,SG GROUP H-NEW,Equity,Equity Securities (Main Board),HKD
 1658,1658.HK,PSBC,Equity,Equity Securities (Main Board),HKD
 1660,1660.HK,SEVEN ELEMENTS,Equity,Equity Securities (Main Board),HKD
 1661,1661.HK,CH FRONTIER TEC,Equity,Equity Securities (Main Board),HKD
@@ -1378,7 +1373,6 @@ stock_code,symbol,name,category,sub_category,currency
 1846,1846.HK,EUROEYES,Equity,Equity Securities (Main Board),HKD
 1847,1847.HK,GHPC,Equity,Equity Securities (Main Board),HKD
 1848,1848.HK,CALC,Equity,Equity Securities (Main Board),HKD
-1849,1849.HK,AM GROUP,Equity,Equity Securities (Main Board),HKD
 1850,1850.HK,BEAUTIFULLIFEGP,Equity,Equity Securities (Main Board),HKD
 1851,1851.HK,GINGKO EDU,Equity,Equity Securities (Main Board),HKD
 1853,1853.HK,CHUNCHENG HEAT,Equity,Equity Securities (Main Board),HKD
@@ -1465,7 +1459,7 @@ stock_code,symbol,name,category,sub_category,currency
 1952,1952.HK,EVEREST MED,Equity,Equity Securities (Main Board),HKD
 1953,1953.HK,SFQ GLOBAL,Equity,Equity Securities (Main Board),HKD
 1955,1955.HK,JOHNSON HLDGS,Equity,Equity Securities (Main Board),HKD
-1956,1956.HK,WENGE AI-50,Equity,Equity Securities (Main Board),HKD
+1956,1956.HK,WENGE AI,Equity,Equity Securities (Main Board),HKD
 1957,1957.HK,MBV INTL,Equity,Equity Securities (Main Board),HKD
 1958,1958.HK,BAIC MOTOR,Equity,Equity Securities (Main Board),HKD
 1959,1959.HK,ZHONG JU INVEST,Equity,Equity Securities (Main Board),HKD
@@ -1548,10 +1542,10 @@ stock_code,symbol,name,category,sub_category,currency
 2105,2105.HK,LAEKNA-B,Equity,Equity Securities (Main Board),HKD
 2107,2107.HK,FIRST SERVICE,Equity,Equity Securities (Main Board),HKD
 2108,2108.HK,K2 F&B,Equity,Equity Securities (Main Board),HKD
-2110,2110.HK,TIAN CHENG-NEW,Equity,Equity Securities (Main Board),HKD
+2110,2110.HK,TIAN CHENG HLDG,Equity,Equity Securities (Main Board),HKD
 2111,2111.HK,BEST PACIFIC,Equity,Equity Securities (Main Board),HKD
 2112,2112.HK,GRACE LIFE-TECH,Equity,Equity Securities (Main Board),HKD
-2113,2113.HK,CENTURY GP-NEW,Equity,Equity Securities (Main Board),HKD
+2113,2113.HK,CENTURY GP INTL,Equity,Equity Securities (Main Board),HKD
 2116,2116.HK,JS INNOV,Equity,Equity Securities (Main Board),HKD
 2119,2119.HK,TSIT WING INTL,Equity,Equity Securities (Main Board),HKD
 2120,2120.HK,KN HOSPITAL,Equity,Equity Securities (Main Board),HKD
@@ -1595,7 +1589,7 @@ stock_code,symbol,name,category,sub_category,currency
 2170,2170.HK,BASECARE-B,Equity,Equity Securities (Main Board),HKD
 2171,2171.HK,CARSGEN-B,Equity,Equity Securities (Main Board),HKD
 2172,2172.HK,MICROPORT NEURO,Equity,Equity Securities (Main Board),HKD
-2175,2175.HK,CH GENERAL EDU,Equity,Equity Securities (Main Board),HKD
+2175,2175.HK,TRILLION HLDG,Equity,Equity Securities (Main Board),HKD
 2176,2176.HK,CCID CONSULTING,Equity,Equity Securities (Main Board),HKD
 2177,2177.HK,UNQ HOLDINGS,Equity,Equity Securities (Main Board),HKD
 2178,2178.HK,PETRO-KING,Equity,Equity Securities (Main Board),HKD
@@ -1684,7 +1678,7 @@ stock_code,symbol,name,category,sub_category,currency
 2295,2295.HK,MAXICITY,Equity,Equity Securities (Main Board),HKD
 2297,2297.HK,RAINMED-B,Equity,Equity Securities (Main Board),HKD
 2298,2298.HK,COSMO LADY,Equity,Equity Securities (Main Board),HKD
-2299,2299.HK,BILLION IND,Equity,Equity Securities (Main Board),HKD
+2299,2299.HK,BILLION IND-NEW,Equity,Equity Securities (Main Board),HKD
 2302,2302.HK,CNNC INT'L,Equity,Equity Securities (Main Board),HKD
 2306,2306.HK,YH ENT,Equity,Equity Securities (Main Board),HKD
 2307,2307.HK,KAM HING INT'L,Equity,Equity Securities (Main Board),HKD
@@ -1745,6 +1739,7 @@ stock_code,symbol,name,category,sub_category,currency
 2381,2381.HK,SMC ELECTRIC,Equity,Equity Securities (Main Board),HKD
 2382,2382.HK,SUNNY OPTICAL,Equity,Equity Securities (Main Board),HKD
 2383,2383.HK,TOM GROUP,Equity,Equity Securities (Main Board),HKD
+2384,2384.HK,DSBJ,Equity,Equity Securities (Main Board),HKD
 2385,2385.HK,READBOY,Equity,Equity Securities (Main Board),HKD
 2386,2386.HK,SINOPEC SEG,Equity,Equity Securities (Main Board),HKD
 2388,2388.HK,BOC HONG KONG,Equity,Equity Securities (Main Board),HKD
@@ -1915,6 +1910,7 @@ stock_code,symbol,name,category,sub_category,currency
 2632,2632.HK,NEW VISION CO,Equity,Equity Securities (Main Board),HKD
 2633,2633.HK,JACOBSON PHARMA,Equity,Equity Securities (Main Board),HKD
 2635,2635.HK,NUOBIKAN,Equity,Equity Securities (Main Board),HKD
+2636,2636.HK,TRANSSION,Equity,Equity Securities (Main Board),HKD
 2637,2637.HK,HAIXI PHARMA,Equity,Equity Securities (Main Board),HKD
 2638,2638.HK,HKELECTRIC-SS,Equity,Equity Securities (Main Board),HKD
 2643,2643.HK,CAOCAO INC,Equity,Equity Securities (Main Board),HKD
@@ -1947,7 +1943,7 @@ stock_code,symbol,name,category,sub_category,currency
 2682,2682.HK,YUN LEE MARINE,Equity,Equity Securities (Main Board),HKD
 2683,2683.HK,WAHSUN HANDBAGS,Equity,Equity Securities (Main Board),HKD
 2685,2685.HK,QUANTGROUP,Equity,Equity Securities (Main Board),HKD
-2687,2687.HK,ABLE DIGI-50,Equity,Equity Securities (Main Board),HKD
+2687,2687.HK,ABLE DIGITAL,Equity,Equity Securities (Main Board),HKD
 2688,2688.HK,ENN ENERGY,Equity,Equity Securities (Main Board),HKD
 2689,2689.HK,ND PAPER,Equity,Equity Securities (Main Board),HKD
 2691,2691.HK,NANHUA FUTURES,Equity,Equity Securities (Main Board),HKD
@@ -1966,10 +1962,10 @@ stock_code,symbol,name,category,sub_category,currency
 2718,2718.HK,MININGLAMP-W,Equity,Equity Securities (Main Board),HKD
 2720,2720.HK,RIDGE OUTDOOR,Equity,Equity Securities (Main Board),HKD
 2722,2722.HK,CHONGQING M&E,Equity,Equity Securities (Main Board),HKD
-2723,2723.HK,DEEPZERO,Equity,Equity Securities (Main Board),HKD
+2723,2723.HK,DEEPZERO-NEW,Equity,Equity Securities (Main Board),HKD
 2726,2726.HK,EPIWORLD,Equity,Equity Securities (Main Board),HKD
 2727,2727.HK,SH ELECTRIC,Equity,Equity Securities (Main Board),HKD
-2728,2728.HK,JINTAI ENGY-NEW,Equity,Equity Securities (Main Board),HKD
+2728,2728.HK,JINTAI ENERGY H,Equity,Equity Securities (Main Board),HKD
 2729,2729.HK,GALAXIS TECH,Equity,Equity Securities (Main Board),HKD
 2738,2738.HK,HUAJIN INTL,Equity,Equity Securities (Main Board),HKD
 2768,2768.HK,GON TECHNOLOGY,Equity,Equity Securities (Main Board),HKD
@@ -1994,6 +1990,7 @@ stock_code,symbol,name,category,sub_category,currency
 2810,2810.HK,PREMIAEMASEAN,Exchange Traded Products,Exchange Traded Funds,HKD
 2811,2811.HK,A VP OPTICAL,Exchange Traded Products,Exchange Traded Funds,HKD
 2812,2812.HK,SAMSUNGCDGN,Exchange Traded Products,Exchange Traded Funds,HKD
+2813,2813.HK,A VP PCB,Exchange Traded Products,Exchange Traded Funds,HKD
 2814,2814.HK,SAMSUNG FANG,Exchange Traded Products,Exchange Traded Funds,HKD
 2815,2815.HK,GX CN LIL GIANT,Exchange Traded Products,Exchange Traded Funds,HKD
 2817,2817.HK,PP CGBOND,Exchange Traded Products,Exchange Traded Funds,HKD
@@ -2009,6 +2006,7 @@ stock_code,symbol,name,category,sub_category,currency
 2828,2828.HK,HSCEI ETF,Exchange Traded Products,Exchange Traded Funds,HKD
 2829,2829.HK,ISHARESCGB,Exchange Traded Products,Exchange Traded Funds,HKD
 2830,2830.HK,CSOP SAUDI,Exchange Traded Products,Exchange Traded Funds,HKD
+2831,2831.HK,PANDO SOL,Exchange Traded Products,Exchange Traded Funds,HKD
 2832,2832.HK,BOSERA STAR50,Exchange Traded Products,Exchange Traded Funds,HKD
 2834,2834.HK,ISHARESND100,Exchange Traded Products,Exchange Traded Funds,HKD
 2835,2835.HK,PHILLIP HKNEWEQ,Exchange Traded Products,Exchange Traded Funds,HKD
@@ -2040,18 +2038,18 @@ stock_code,symbol,name,category,sub_category,currency
 2892,2892.HK,MILLION CITIES,Equity,Equity Securities (Main Board),HKD
 2898,2898.HK,SUNHO BIO-B,Equity,Equity Securities (Main Board),HKD
 2899,2899.HK,ZIJIN MINING,Equity,Equity Securities (Main Board),HKD
-2913,2913.HK,TIAN CHENG-OLD,Equity,Equity Securities (Main Board),HKD
-2915,2915.HK,YUNJI,Equity,Equity Securities (Main Board),HKD
-2920,2920.HK,BONJOUR H-OLD,Equity,Equity Securities (Main Board),HKD
-2921,2921.HK,CAPITAL IND-OLD,Equity,Equity Securities (Main Board),HKD
-2922,2922.HK,REALORD TEC-OLD,Equity,Equity Securities (Main Board),HKD
-2923,2923.HK,CENTURY GP-OLD,Equity,Equity Securities (Main Board),HKD
-2925,2925.HK,JINTAI ENGY-OLD,Equity,Equity Securities (Main Board),HKD
-2929,2929.HK,TSINGTAO BR-2K,Equity,Equity Securities (Main Board),HKD
-2930,2930.HK,ABLE DIGI-100,Equity,Equity Securities (Main Board),HKD
-2933,2933.HK,YUK WING GP RTS,Equity,Equity Securities (Main Board),HKD
-2935,2935.HK,WENGE AI-200,Equity,Equity Securities (Main Board),HKD
-2938,2938.HK,KING INTL INV,Equity,Equity Securities (Main Board),HKD
+2934,2934.HK,CHINA SANDI-OLD,Equity,Equity Securities (Main Board),HKD
+2936,2936.HK,SG GROUP H-OLD,Equity,Equity Securities (Main Board),HKD
+2938,2938.HK,KING INTL-OLD,Equity,Equity Securities (Main Board),HKD
+2942,2942.HK,STAR GROUP-OLD,Equity,Equity Securities (Main Board),HKD
+2943,2943.HK,BILLION IND-OLD,Equity,Equity Securities (Main Board),HKD
+2945,2945.HK,GENSCRIPT B-2K,Equity,Equity Securities (Main Board),HKD
+2947,2947.HK,DEEPZERO-OLD,Equity,Equity Securities (Main Board),HKD
+2948,2948.HK,TR INTERIORS,Equity,Equity Securities (Main Board),HKD
+2950,2950.HK,ALPHA PRO H RTS,Equity,Equity Securities (Main Board),HKD
+2952,2952.HK,GROWN UP GROUP,Equity,Equity Securities (Main Board),HKD
+2955,2955.HK,JINXUN RES-200,Equity,Equity Securities (Main Board),HKD
+2956,2956.HK,BRIGHT FUTURE,Equity,Equity Securities (Main Board),HKD
 3001,3001.HK,PP CNUSDPROP,Exchange Traded Products,Exchange Traded Funds,HKD
 3002,3002.HK,A MBC BTCGOLD,Exchange Traded Products,Exchange Traded Funds,HKD
 3003,3003.HK,CSOP MSCI A 50,Exchange Traded Products,Exchange Traded Funds,HKD
@@ -2245,7 +2243,6 @@ stock_code,symbol,name,category,sub_category,currency
 3423,3423.HK,CMS HS TECH,Exchange Traded Products,Exchange Traded Funds,HKD
 3425,3425.HK,MBC ETH,Exchange Traded Products,Exchange Traded Funds,HKD
 3426,3426.HK,A DOO WEB3,Exchange Traded Products,Exchange Traded Funds,HKD
-3427,3427.HK,FB MULTIASSET,Exchange Traded Products,Exchange Traded Funds,HKD
 3428,3428.HK,GX CL HK-US,Exchange Traded Products,Exchange Traded Funds,HKD
 3430,3430.HK,MBC BTC,Exchange Traded Products,Exchange Traded Funds,HKD
 3431,3431.HK,CSOP HKKRTECH,Exchange Traded Products,Exchange Traded Funds,HKD
@@ -2299,6 +2296,7 @@ stock_code,symbol,name,category,sub_category,currency
 3525,3525.HK,CAM INNODRUGS,Exchange Traded Products,Exchange Traded Funds,HKD
 3533,3533.HK,XA GX GOLD CC,Exchange Traded Products,Exchange Traded Funds,HKD
 3535,3535.HK,CSOP HKJPCF,Exchange Traded Products,Exchange Traded Funds,HKD
+3536,3536.HK,CUAM CNGBL SEMI,Exchange Traded Products,Exchange Traded Funds,HKD
 3537,3537.HK,A CSOP KOSPICC,Exchange Traded Products,Exchange Traded Funds,HKD
 3555,3555.HK,AGX HSDIV ENH,Exchange Traded Products,Exchange Traded Funds,HKD
 3566,3566.HK,GF GL METAL,Exchange Traded Products,Exchange Traded Funds,HKD
@@ -2322,7 +2320,7 @@ stock_code,symbol,name,category,sub_category,currency
 3626,3626.HK,EAST NOVA HLDGS,Equity,Equity Securities (Main Board),HKD
 3628,3628.HK,RENHENG ENT,Equity,Equity Securities (Main Board),HKD
 3633,3633.HK,ZHONGYU ENERGY,Equity,Equity Securities (Main Board),HKD
-3636,3636.HK,JINXUN RESOURCE,Equity,Equity Securities (Main Board),HKD
+3636,3636.HK,JINXUN RES-500,Equity,Equity Securities (Main Board),HKD
 3638,3638.HK,HUNLICAR GROUP,Equity,Equity Securities (Main Board),HKD
 3639,3639.HK,YIDA CHINA,Equity,Equity Securities (Main Board),HKD
 3650,3650.HK,KEEP,Equity,Equity Securities (Main Board),HKD
@@ -2563,7 +2561,6 @@ stock_code,symbol,name,category,sub_category,currency
 6871,6871.HK,ROBOTPHOENIX,Equity,Equity Securities (Main Board),HKD
 6872,6872.HK,TENNOR THERAP-B,Equity,Equity Securities (Main Board),HKD
 6877,6877.HK,TE HEALTHCARE,Equity,Equity Securities (Main Board),HKD
-6878,6878.HK,DIFFER GP AUTO,Equity,Equity Securities (Main Board),HKD
 6880,6880.HK,MOMENTA-W,Equity,Equity Securities (Main Board),HKD
 6881,6881.HK,CGS,Equity,Equity Securities (Main Board),HKD
 6882,6882.HK,EGL HOLDINGS,Equity,Equity Securities (Main Board),HKD
@@ -2658,7 +2655,7 @@ stock_code,symbol,name,category,sub_category,currency
 8020,8020.HK,UNITAS HOLD,Equity,Equity Securities (GEM),HKD
 8021,8021.HK,WLS HOLDINGS,Equity,Equity Securities (GEM),HKD
 8023,8023.HK,KWONG MAN KEE,Equity,Equity Securities (GEM),HKD
-8026,8026.HK,CB GLOBAL,Equity,Equity Securities (GEM),HKD
+8026,8026.HK,CB GLOBAL-NEW,Equity,Equity Securities (GEM),HKD
 8027,8027.HK,KPM HOLDING,Equity,Equity Securities (GEM),HKD
 8028,8028.HK,TIMELESS,Equity,Equity Securities (GEM),HKD
 8029,8029.HK,CI FIN TECH GP,Equity,Equity Securities (GEM),HKD
@@ -2668,19 +2665,17 @@ stock_code,symbol,name,category,sub_category,currency
 8035,8035.HK,JANCO HOLDINGS,Equity,Equity Securities (GEM),HKD
 8036,8036.HK,EBROKER GROUP,Equity,Equity Securities (GEM),HKD
 8037,8037.HK,CH BIOTECH SER,Equity,Equity Securities (GEM),HKD
-8039,8039.HK,CHINA COME RIDE,Equity,Equity Securities (GEM),HKD
 8040,8040.HK,COOLPOINT INNO,Equity,Equity Securities (GEM),HKD
 8041,8041.HK,INTELLIMARK AI,Equity,Equity Securities (GEM),HKD
 8042,8042.HK,KOS TALENT GP,Equity,Equity Securities (GEM),HKD
 8043,8043.HK,ATLINKS,Equity,Equity Securities (GEM),HKD
-8047,8047.HK,CHINA OCEAN GP,Equity,Equity Securities (GEM),HKD
 8049,8049.HK,JILIN CHANGLONG,Equity,Equity Securities (GEM),HKD
 8050,8050.HK,CITY COOLXUAN,Equity,Equity Securities (GEM),HKD
 8051,8051.HK,CIRCUTECH,Equity,Equity Securities (GEM),HKD
 8052,8052.HK,LUK HING ENT,Equity,Equity Securities (GEM),HKD
 8056,8056.HK,LIFE CONCEPTS,Equity,Equity Securities (GEM),HKD
 8057,8057.HK,MADISON HLDG,Equity,Equity Securities (GEM),HKD
-8059,8059.HK,GLORY FLAME,Equity,Equity Securities (GEM),HKD
+8059,8059.HK,GLORY FLAME-NEW,Equity,Equity Securities (GEM),HKD
 8060,8060.HK,GLOBAL LINK,Equity,Equity Securities (GEM),HKD
 8062,8062.HK,EFT SOLUTIONS,Equity,Equity Securities (GEM),HKD
 8065,8065.HK,KML TECH,Equity,Equity Securities (GEM),HKD
@@ -2711,14 +2706,14 @@ stock_code,symbol,name,category,sub_category,currency
 8111,8111.HK,CT IND GROUP,Equity,Equity Securities (GEM),HKD
 8112,8112.HK,CORNERSTONE FIN,Equity,Equity Securities (GEM),HKD
 8113,8113.HK,V&V TECH,Equity,Equity Securities (GEM),HKD
-8115,8115.HK,QINGDA ORI-500,Equity,Equity Securities (GEM),HKD
+8115,8115.HK,QINGDA ORIENTAL,Equity,Equity Securities (GEM),HKD
 8117,8117.HK,CHI P ENERGY,Equity,Equity Securities (GEM),HKD
 8118,8118.HK,ZHONGZI INTL H,Equity,Equity Securities (GEM),HKD
 8120,8120.HK,CH DEMETER FIN,Equity,Equity Securities (GEM),HKD
 8121,8121.HK,GUOEN HOLDINGS,Equity,Equity Securities (GEM),HKD
 8123,8123.HK,SINOFORTUNE FIN,Equity,Equity Securities (GEM),HKD
 8125,8125.HK,RJVAN,Equity,Equity Securities (GEM),HKD
-8128,8128.HK,SINO ENGY CONS,Equity,Equity Securities (GEM),HKD
+8128,8128.HK,SINO ENGY C-NEW,Equity,Equity Securities (GEM),HKD
 8130,8130.HK,DADI INTL GROUP,Equity,Equity Securities (GEM),HKD
 8131,8131.HK,NOVATECH INTEL,Equity,Equity Securities (GEM),HKD
 8132,8132.HK,CENTURY EN INTL,Equity,Equity Securities (GEM),HKD
@@ -2736,7 +2731,7 @@ stock_code,symbol,name,category,sub_category,currency
 8153,8153.HK,JIADING INTL GP,Equity,Equity Securities (GEM),HKD
 8156,8156.HK,SINOPHARM TECH,Equity,Equity Securities (GEM),HKD
 8158,8158.HK,CRMI,Equity,Equity Securities (GEM),HKD
-8159,8159.HK,CU VENTURE INV,Equity,Equity Securities (GEM),HKD
+8159,8159.HK,CU VENTURE-NEW,Equity,Equity Securities (GEM),HKD
 8160,8160.HK,GOLDWAY EDU,Equity,Equity Securities (GEM),HKD
 8161,8161.HK,MEDINET GROUP,Equity,Equity Securities (GEM),HKD
 8162,8162.HK,LOCO HK,Equity,Equity Securities (GEM),HKD
@@ -2762,7 +2757,7 @@ stock_code,symbol,name,category,sub_category,currency
 8201,8201.HK,PPS INT'L,Equity,Equity Securities (GEM),HKD
 8203,8203.HK,KAISUN HOLDINGS,Equity,Equity Securities (GEM),HKD
 8205,8205.HK,JIAODA WITHUB,Equity,Equity Securities (GEM),HKD
-8206,8206.HK,S ROBOT EDU,Equity,Equity Securities (GEM),HKD
+8206,8206.HK,S ROBOT EDU-NEW,Equity,Equity Securities (GEM),HKD
 8208,8208.HK,RADIANCE GLO GP,Equity,Equity Securities (GEM),HKD
 8210,8210.HK,DLC ASIA,Equity,Equity Securities (GEM),HKD
 8213,8213.HK,STARGLORY HLDGS,Equity,Equity Securities (GEM),HKD
@@ -2780,7 +2775,7 @@ stock_code,symbol,name,category,sub_category,currency
 8232,8232.HK,THAC GROUP,Equity,Equity Securities (GEM),HKD
 8237,8237.HK,LINK HOLDINGS,Equity,Equity Securities (GEM),HKD
 8238,8238.HK,JIUFANG DIGITAL,Equity,Equity Securities (GEM),HKD
-8239,8239.HK,CAPITAL FIN,Equity,Equity Securities (GEM),HKD
+8239,8239.HK,CAPITAL FIN-NEW,Equity,Equity Securities (GEM),HKD
 8241,8241.HK,YING KEE TEA,Equity,Equity Securities (GEM),HKD
 8245,8245.HK,CANOPY SKYFIRE,Equity,Equity Securities (GEM),HKD
 8246,8246.HK,ZHONGHUA GAS,Equity,Equity Securities (GEM),HKD
@@ -2819,7 +2814,7 @@ stock_code,symbol,name,category,sub_category,currency
 8311,8311.HK,PERFECT OPT,Equity,Equity Securities (GEM),HKD
 8313,8313.HK,ZACD,Equity,Equity Securities (GEM),HKD
 8315,8315.HK,CEN PLAZA HOTEL,Equity,Equity Securities (GEM),HKD
-8316,8316.HK,CHINA HONGBAO,Equity,Equity Securities (GEM),HKD
+8316,8316.HK,SWIFTLIFE,Equity,Equity Securities (GEM),HKD
 8317,8317.HK,FINET GROUP,Equity,Equity Securities (GEM),HKD
 8319,8319.HK,EXPERT SYS,Equity,Equity Securities (GEM),HKD
 8320,8320.HK,AEC GROUP,Equity,Equity Securities (GEM),HKD
@@ -2854,7 +2849,7 @@ stock_code,symbol,name,category,sub_category,currency
 8385,8385.HK,PROSPEROUSPRINT,Equity,Equity Securities (GEM),HKD
 8391,8391.HK,CORNERSTONE TEC,Equity,Equity Securities (GEM),HKD
 8392,8392.HK,SATU HOLDINGS,Equity,Equity Securities (GEM),HKD
-8395,8395.HK,ZXZN QI-HOUSE,Equity,Equity Securities (GEM),HKD
+8395,8395.HK,ZXZN QI-HSE-5K,Equity,Equity Securities (GEM),HKD
 8400,8400.HK,ASIA PIONEER,Equity,Equity Securities (GEM),HKD
 8401,8401.HK,HUA XIA WATER,Equity,Equity Securities (GEM),HKD
 8402,8402.HK,PLATEAU TL,Equity,Equity Securities (GEM),HKD
@@ -2910,7 +2905,7 @@ stock_code,symbol,name,category,sub_category,currency
 8500,8500.HK,ICONCULTURE,Equity,Equity Securities (GEM),HKD
 8501,8501.HK,SANBASE CORP,Equity,Equity Securities (GEM),HKD
 8502,8502.HK,OCEAN LINE PORT,Equity,Equity Securities (GEM),HKD
-8507,8507.HK,I.CENTURY HLDG,Equity,Equity Securities (GEM),HKD
+8507,8507.HK,CHI ECO LAND MT,Equity,Equity Securities (GEM),HKD
 8509,8509.HK,WINE'S LINK,Equity,Equity Securities (GEM),HKD
 8510,8510.HK,TOPSTANDARDCORP,Equity,Equity Securities (GEM),HKD
 8511,8511.HK,MIN FU INTL,Equity,Equity Securities (GEM),HKD
@@ -2931,10 +2926,14 @@ stock_code,symbol,name,category,sub_category,currency
 8545,8545.HK,AMUSE GROUP,Equity,Equity Securities (GEM),HKD
 8547,8547.HK,PACIFIC LEGEND,Equity,Equity Securities (GEM),HKD
 8549,8549.HK,GOLDEN LEAF INT,Equity,Equity Securities (GEM),HKD
-8567,8567.HK,GF HEALTHCARE,Equity,Equity Securities (GEM),HKD
-8573,8573.HK,SINO ENGY CONS,Equity,Equity Securities (GEM),HKD
-8582,8582.HK,QINGDA ORI-4000,Equity,Equity Securities (GEM),HKD
-8583,8583.HK,CB GLOBAL,Equity,Equity Securities (GEM),HKD
+8551,8551.HK,ZXZN QI-HSE-20K,Equity,Equity Securities (GEM),HKD
+8552,8552.HK,CU VENTURE-OLD,Equity,Equity Securities (GEM),HKD
+8555,8555.HK,ASIAPAC FIN RTS,Equity,Equity Securities (GEM),HKD
+8556,8556.HK,S ROBOT EDU-OLD,Equity,Equity Securities (GEM),HKD
+8572,8572.HK,GLORY FLAME-OLD,Equity,Equity Securities (GEM),HKD
+8573,8573.HK,SINO ENGY C-OLD,Equity,Equity Securities (GEM),HKD
+8583,8583.HK,CB GLOBAL-OLD,Equity,Equity Securities (GEM),HKD
+8585,8585.HK,CAPITAL FIN-OLD,Equity,Equity Securities (GEM),HKD
 8601,8601.HK,BOLTEK,Equity,Equity Securities (GEM),HKD
 8606,8606.HK,KINETIX SYSTEMS,Equity,Equity Securities (GEM),HKD
 8610,8610.HK,BBSB INTL,Equity,Equity Securities (GEM),HKD
@@ -3030,7 +3029,7 @@ stock_code,symbol,name,category,sub_category,currency
 9926,9926.HK,AKESO,Equity,Equity Securities (Main Board),HKD
 9927,9927.HK,SERES,Equity,Equity Securities (Main Board),HKD
 9928,9928.HK,TIMES NEIGHBOR,Equity,Equity Securities (Main Board),HKD
-9929,9929.HK,SEM HLDGS,Equity,Equity Securities (Main Board),HKD
+9929,9929.HK,YAOPOP,Equity,Equity Securities (Main Board),HKD
 9930,9930.HK,HORIZON CD,Equity,Equity Securities (Main Board),HKD
 9933,9933.HK,GHW INTL,Equity,Equity Securities (Main Board),HKD
 9936,9936.HK,XIMEI RESOURCES,Equity,Equity Securities (Main Board),HKD
