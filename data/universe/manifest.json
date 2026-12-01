@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-11-01T07:06:21.727711+00:00",
+  "updated_at_utc": "2026-12-01T17:00:56.804979+00:00",
   "sources": {
     "hkex_list_of_securities_xlsx": "https://www.hkex.com.hk/eng/services/trading/securities/securitieslists/ListOfSecurities.xlsx",
     "yahoo_finance_daily_bars": "yfinance"
@@ -17,31 +17,31 @@
     "pre_scan_generated_exclusions": "30日平均成交額 < 1500萬港元，或 Yahoo 對不到 / 疑似已下市代號"
   },
   "counts": {
-    "symbols": 3067,
-    "generated_exclusions": 2459,
-    "smallcap_symbols": 2453,
-    "missing_symbols": 6
+    "symbols": 3068,
+    "generated_exclusions": 2473,
+    "smallcap_symbols": 2441,
+    "missing_symbols": 32
   },
   "files": {
     "hkex_ListOfSecurities.xlsx": {
-      "sha256": "5cbaa3fd218d153e8313319cedbbb07ff7f4e10134ea4b42400ca19dc748d18b",
-      "bytes": 1348979
+      "sha256": "486acf5bf2a7fa238e895be96ca605253acf19c7d852ba33081ebc0dd52cd110",
+      "bytes": 1344104
     },
     "hk_symbols.csv": {
-      "sha256": "58e5774d006d2ddc0e3edd4fbe7848ab5640d7fb60c0784e8618cc721b8d747c",
-      "bytes": 207343
+      "sha256": "3bcc6ec2a98ec91d509314a11a7a615f41d79cdc88f37cdd8e7abba53549f646",
+      "bytes": 207413
     },
     "monthly_excluded_symbols.json": {
-      "sha256": "48788b9ca50a00850a384e03c9f04fbd932e4e0a84203406a8f6112b55b51013",
-      "bytes": 799421
+      "sha256": "bacfa498c82f1c726d8ac908543772c9e2b253c59027a32dedcf4147c53d49d1",
+      "bytes": 803829
     },
     "monthly_excluded_symbols.csv": {
-      "sha256": "6770dcb373dd5eaad502bc0da72a3de3eab76011572476ffae4d09281a23d5c7",
-      "bytes": 263004
+      "sha256": "5fc3eddd310aa0eb21523534484c745a1ff9bf19d331390f4de1c521f5e1efbf",
+      "bytes": 264255
     },
     "monthly_excluded_symbols.txt": {
-      "sha256": "80ac123c69430274e56ebb10fbd6359c786a739a59520bc0fe4c03e1b0c513f0",
-      "bytes": 19672
+      "sha256": "9f4ca1eb032910713b0dc30a504de00f33c55e90600f86fa1eb5787a6e4ee7b7",
+      "bytes": 19784
     }
   }
 }

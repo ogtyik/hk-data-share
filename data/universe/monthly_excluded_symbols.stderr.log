@@ -382,3 +382,81 @@
 [2026-11-01T07:06:07Z] MONTHLY_EXCLUSION_BATCH_DONE period=2mo batch=38/39 size=80 ok=80 miss=0 cumulative_ok=3040 cumulative_miss=0 elapsed=9.83s
 [2026-11-01T07:06:07Z] MONTHLY_EXCLUSION_BATCH_START period=2mo batch=39/39 size=27 accumulated_ok=3040 accumulated_miss=0
 [2026-11-01T07:06:11Z] MONTHLY_EXCLUSION_BATCH_DONE period=2mo batch=39/39 size=27 ok=27 miss=0 cumulative_ok=3067 cumulative_miss=0 elapsed=3.90s
+[2026-12-01T16:49:31Z] MONTHLY_EXCLUSION_BATCH_START period=2mo batch=1/39 size=80 accumulated_ok=0 accumulated_miss=0
+[2026-12-01T16:49:49Z] MONTHLY_EXCLUSION_BATCH_DONE period=2mo batch=1/39 size=80 ok=80 miss=0 cumulative_ok=80 cumulative_miss=0 elapsed=17.25s
+[2026-12-01T16:49:49Z] MONTHLY_EXCLUSION_BATCH_START period=2mo batch=2/39 size=80 accumulated_ok=80 accumulated_miss=0
+[2026-12-01T16:50:08Z] MONTHLY_EXCLUSION_BATCH_DONE period=2mo batch=2/39 size=80 ok=80 miss=0 cumulative_ok=160 cumulative_miss=0 elapsed=19.27s
+[2026-12-01T16:50:08Z] MONTHLY_EXCLUSION_BATCH_START period=2mo batch=3/39 size=80 accumulated_ok=160 accumulated_miss=0
+[2026-12-01T16:50:25Z] MONTHLY_EXCLUSION_BATCH_DONE period=2mo batch=3/39 size=80 ok=80 miss=0 cumulative_ok=240 cumulative_miss=0 elapsed=16.91s
+[2026-12-01T16:50:25Z] MONTHLY_EXCLUSION_BATCH_START period=2mo batch=4/39 size=80 accumulated_ok=240 accumulated_miss=0
+[2026-12-01T16:50:45Z] MONTHLY_EXCLUSION_BATCH_DONE period=2mo batch=4/39 size=80 ok=80 miss=0 cumulative_ok=320 cumulative_miss=0 elapsed=19.42s
+[2026-12-01T16:50:45Z] MONTHLY_EXCLUSION_BATCH_START period=2mo batch=5/39 size=80 accumulated_ok=320 accumulated_miss=0
+[2026-12-01T16:51:02Z] MONTHLY_EXCLUSION_BATCH_DONE period=2mo batch=5/39 size=80 ok=80 miss=0 cumulative_ok=400 cumulative_miss=0 elapsed=16.88s
+[2026-12-01T16:51:02Z] MONTHLY_EXCLUSION_BATCH_START period=2mo batch=6/39 size=80 accumulated_ok=400 accumulated_miss=0
+[2026-12-01T16:51:20Z] MONTHLY_EXCLUSION_BATCH_DONE period=2mo batch=6/39 size=80 ok=80 miss=0 cumulative_ok=480 cumulative_miss=0 elapsed=18.44s
+[2026-12-01T16:51:20Z] MONTHLY_EXCLUSION_BATCH_START period=2mo batch=7/39 size=80 accumulated_ok=480 accumulated_miss=0
+[2026-12-01T16:51:43Z] MONTHLY_EXCLUSION_BATCH_DONE period=2mo batch=7/39 size=80 ok=80 miss=0 cumulative_ok=560 cumulative_miss=0 elapsed=22.22s
+[2026-12-01T16:51:43Z] MONTHLY_EXCLUSION_BATCH_START period=2mo batch=8/39 size=80 accumulated_ok=560 accumulated_miss=0
+[2026-12-01T16:52:02Z] MONTHLY_EXCLUSION_BATCH_DONE period=2mo batch=8/39 size=80 ok=80 miss=0 cumulative_ok=640 cumulative_miss=0 elapsed=19.39s
+[2026-12-01T16:52:02Z] MONTHLY_EXCLUSION_BATCH_START period=2mo batch=9/39 size=80 accumulated_ok=640 accumulated_miss=0
+[2026-12-01T16:52:20Z] MONTHLY_EXCLUSION_BATCH_DONE period=2mo batch=9/39 size=80 ok=80 miss=0 cumulative_ok=720 cumulative_miss=0 elapsed=17.91s
+[2026-12-01T16:52:20Z] MONTHLY_EXCLUSION_BATCH_START period=2mo batch=10/39 size=80 accumulated_ok=720 accumulated_miss=0
+[2026-12-01T16:52:38Z] MONTHLY_EXCLUSION_BATCH_DONE period=2mo batch=10/39 size=80 ok=80 miss=0 cumulative_ok=800 cumulative_miss=0 elapsed=17.24s
+[2026-12-01T16:52:38Z] MONTHLY_EXCLUSION_BATCH_START period=2mo batch=11/39 size=80 accumulated_ok=800 accumulated_miss=0
+[2026-12-01T16:52:57Z] MONTHLY_EXCLUSION_BATCH_DONE period=2mo batch=11/39 size=80 ok=80 miss=0 cumulative_ok=880 cumulative_miss=0 elapsed=19.21s
+[2026-12-01T16:52:57Z] MONTHLY_EXCLUSION_BATCH_START period=2mo batch=12/39 size=80 accumulated_ok=880 accumulated_miss=0
+[2026-12-01T16:53:14Z] MONTHLY_EXCLUSION_BATCH_DONE period=2mo batch=12/39 size=80 ok=80 miss=0 cumulative_ok=960 cumulative_miss=0 elapsed=16.75s
+[2026-12-01T16:53:14Z] MONTHLY_EXCLUSION_BATCH_START period=2mo batch=13/39 size=80 accumulated_ok=960 accumulated_miss=0
+[2026-12-01T16:53:32Z] MONTHLY_EXCLUSION_BATCH_DONE period=2mo batch=13/39 size=80 ok=80 miss=0 cumulative_ok=1040 cumulative_miss=0 elapsed=17.61s
+[2026-12-01T16:53:32Z] MONTHLY_EXCLUSION_BATCH_START period=2mo batch=14/39 size=80 accumulated_ok=1040 accumulated_miss=0
+[2026-12-01T16:53:49Z] MONTHLY_EXCLUSION_BATCH_DONE period=2mo batch=14/39 size=80 ok=80 miss=0 cumulative_ok=1120 cumulative_miss=0 elapsed=17.73s
+[2026-12-01T16:53:50Z] MONTHLY_EXCLUSION_BATCH_START period=2mo batch=15/39 size=80 accumulated_ok=1120 accumulated_miss=0
+[2026-12-01T16:54:07Z] MONTHLY_EXCLUSION_BATCH_DONE period=2mo batch=15/39 size=80 ok=80 miss=0 cumulative_ok=1200 cumulative_miss=0 elapsed=17.26s
+[2026-12-01T16:54:07Z] MONTHLY_EXCLUSION_BATCH_START period=2mo batch=16/39 size=80 accumulated_ok=1200 accumulated_miss=0
+[2026-12-01T16:54:22Z] MONTHLY_EXCLUSION_BATCH_DONE period=2mo batch=16/39 size=80 ok=80 miss=0 cumulative_ok=1280 cumulative_miss=0 elapsed=15.36s
+[2026-12-01T16:54:22Z] MONTHLY_EXCLUSION_BATCH_START period=2mo batch=17/39 size=80 accumulated_ok=1280 accumulated_miss=0
+[2026-12-01T16:54:39Z] MONTHLY_EXCLUSION_BATCH_DONE period=2mo batch=17/39 size=80 ok=80 miss=0 cumulative_ok=1360 cumulative_miss=0 elapsed=16.37s
+[2026-12-01T16:54:39Z] MONTHLY_EXCLUSION_BATCH_START period=2mo batch=18/39 size=80 accumulated_ok=1360 accumulated_miss=0
+[2026-12-01T16:54:59Z] MONTHLY_EXCLUSION_BATCH_DONE period=2mo batch=18/39 size=80 ok=80 miss=0 cumulative_ok=1440 cumulative_miss=0 elapsed=19.58s
+[2026-12-01T16:54:59Z] MONTHLY_EXCLUSION_BATCH_START period=2mo batch=19/39 size=80 accumulated_ok=1440 accumulated_miss=0
+[2026-12-01T16:55:16Z] MONTHLY_EXCLUSION_BATCH_DONE period=2mo batch=19/39 size=80 ok=80 miss=0 cumulative_ok=1520 cumulative_miss=0 elapsed=17.36s
+[2026-12-01T16:55:16Z] MONTHLY_EXCLUSION_BATCH_START period=2mo batch=20/39 size=80 accumulated_ok=1520 accumulated_miss=0
+[2026-12-01T16:55:32Z] MONTHLY_EXCLUSION_BATCH_DONE period=2mo batch=20/39 size=80 ok=80 miss=0 cumulative_ok=1600 cumulative_miss=0 elapsed=15.98s
+[2026-12-01T16:55:32Z] MONTHLY_EXCLUSION_BATCH_START period=2mo batch=21/39 size=80 accumulated_ok=1600 accumulated_miss=0
+[2026-12-01T16:55:50Z] MONTHLY_EXCLUSION_BATCH_DONE period=2mo batch=21/39 size=80 ok=80 miss=0 cumulative_ok=1680 cumulative_miss=0 elapsed=17.46s
+[2026-12-01T16:55:50Z] MONTHLY_EXCLUSION_BATCH_START period=2mo batch=22/39 size=80 accumulated_ok=1680 accumulated_miss=0
+[2026-12-01T16:56:07Z] MONTHLY_EXCLUSION_BATCH_DONE period=2mo batch=22/39 size=80 ok=80 miss=0 cumulative_ok=1760 cumulative_miss=0 elapsed=17.41s
+[2026-12-01T16:56:08Z] MONTHLY_EXCLUSION_BATCH_START period=2mo batch=23/39 size=80 accumulated_ok=1760 accumulated_miss=0
+[2026-12-01T16:56:24Z] MONTHLY_EXCLUSION_BATCH_DONE period=2mo batch=23/39 size=80 ok=80 miss=0 cumulative_ok=1840 cumulative_miss=0 elapsed=16.88s
+[2026-12-01T16:56:25Z] MONTHLY_EXCLUSION_BATCH_START period=2mo batch=24/39 size=80 accumulated_ok=1840 accumulated_miss=0
+[2026-12-01T16:56:42Z] MONTHLY_EXCLUSION_BATCH_DONE period=2mo batch=24/39 size=80 ok=80 miss=0 cumulative_ok=1920 cumulative_miss=0 elapsed=17.10s
+[2026-12-01T16:56:42Z] MONTHLY_EXCLUSION_BATCH_START period=2mo batch=25/39 size=80 accumulated_ok=1920 accumulated_miss=0
+[2026-12-01T16:56:59Z] MONTHLY_EXCLUSION_BATCH_DONE period=2mo batch=25/39 size=80 ok=80 miss=0 cumulative_ok=2000 cumulative_miss=0 elapsed=17.10s
+[2026-12-01T16:56:59Z] MONTHLY_EXCLUSION_BATCH_START period=2mo batch=26/39 size=80 accumulated_ok=2000 accumulated_miss=0
+[2026-12-01T16:57:17Z] MONTHLY_EXCLUSION_BATCH_DONE period=2mo batch=26/39 size=80 ok=80 miss=0 cumulative_ok=2080 cumulative_miss=0 elapsed=17.55s
+[2026-12-01T16:57:17Z] MONTHLY_EXCLUSION_BATCH_START period=2mo batch=27/39 size=80 accumulated_ok=2080 accumulated_miss=0
+[2026-12-01T16:57:33Z] MONTHLY_EXCLUSION_BATCH_DONE period=2mo batch=27/39 size=80 ok=80 miss=0 cumulative_ok=2160 cumulative_miss=0 elapsed=16.44s
+[2026-12-01T16:57:33Z] MONTHLY_EXCLUSION_BATCH_START period=2mo batch=28/39 size=80 accumulated_ok=2160 accumulated_miss=0
+[2026-12-01T16:57:50Z] MONTHLY_EXCLUSION_BATCH_DONE period=2mo batch=28/39 size=80 ok=80 miss=0 cumulative_ok=2240 cumulative_miss=0 elapsed=17.01s
+[2026-12-01T16:57:51Z] MONTHLY_EXCLUSION_BATCH_START period=2mo batch=29/39 size=80 accumulated_ok=2240 accumulated_miss=0
+[2026-12-01T16:58:08Z] MONTHLY_EXCLUSION_BATCH_DONE period=2mo batch=29/39 size=80 ok=80 miss=0 cumulative_ok=2320 cumulative_miss=0 elapsed=17.98s
+[2026-12-01T16:58:09Z] MONTHLY_EXCLUSION_BATCH_START period=2mo batch=30/39 size=80 accumulated_ok=2320 accumulated_miss=0
+[2026-12-01T16:58:26Z] MONTHLY_EXCLUSION_BATCH_DONE period=2mo batch=30/39 size=80 ok=80 miss=0 cumulative_ok=2400 cumulative_miss=0 elapsed=16.94s
+[2026-12-01T16:58:26Z] MONTHLY_EXCLUSION_BATCH_START period=2mo batch=31/39 size=80 accumulated_ok=2400 accumulated_miss=0
+[2026-12-01T16:58:44Z] MONTHLY_EXCLUSION_BATCH_DONE period=2mo batch=31/39 size=80 ok=80 miss=0 cumulative_ok=2480 cumulative_miss=0 elapsed=17.97s
+[2026-12-01T16:58:44Z] MONTHLY_EXCLUSION_BATCH_START period=2mo batch=32/39 size=80 accumulated_ok=2480 accumulated_miss=0
+[2026-12-01T16:59:01Z] MONTHLY_EXCLUSION_BATCH_DONE period=2mo batch=32/39 size=80 ok=80 miss=0 cumulative_ok=2560 cumulative_miss=0 elapsed=16.70s
+[2026-12-01T16:59:01Z] MONTHLY_EXCLUSION_BATCH_START period=2mo batch=33/39 size=80 accumulated_ok=2560 accumulated_miss=0
+[2026-12-01T16:59:16Z] MONTHLY_EXCLUSION_BATCH_DONE period=2mo batch=33/39 size=80 ok=80 miss=0 cumulative_ok=2640 cumulative_miss=0 elapsed=15.05s
+[2026-12-01T16:59:16Z] MONTHLY_EXCLUSION_BATCH_START period=2mo batch=34/39 size=80 accumulated_ok=2640 accumulated_miss=0
+[2026-12-01T16:59:32Z] MONTHLY_EXCLUSION_BATCH_DONE period=2mo batch=34/39 size=80 ok=80 miss=0 cumulative_ok=2720 cumulative_miss=0 elapsed=16.21s
+[2026-12-01T16:59:32Z] MONTHLY_EXCLUSION_BATCH_START period=2mo batch=35/39 size=80 accumulated_ok=2720 accumulated_miss=0
+[2026-12-01T16:59:50Z] MONTHLY_EXCLUSION_BATCH_DONE period=2mo batch=35/39 size=80 ok=80 miss=0 cumulative_ok=2800 cumulative_miss=0 elapsed=17.62s
+[2026-12-01T16:59:50Z] MONTHLY_EXCLUSION_BATCH_START period=2mo batch=36/39 size=80 accumulated_ok=2800 accumulated_miss=0
+[2026-12-01T17:00:08Z] MONTHLY_EXCLUSION_BATCH_DONE period=2mo batch=36/39 size=80 ok=80 miss=0 cumulative_ok=2880 cumulative_miss=0 elapsed=17.46s
+[2026-12-01T17:00:08Z] MONTHLY_EXCLUSION_BATCH_START period=2mo batch=37/39 size=80 accumulated_ok=2880 accumulated_miss=0
+[2026-12-01T17:00:25Z] MONTHLY_EXCLUSION_BATCH_DONE period=2mo batch=37/39 size=80 ok=80 miss=0 cumulative_ok=2960 cumulative_miss=0 elapsed=17.62s
+[2026-12-01T17:00:25Z] MONTHLY_EXCLUSION_BATCH_START period=2mo batch=38/39 size=80 accumulated_ok=2960 accumulated_miss=0
+[2026-12-01T17:00:41Z] MONTHLY_EXCLUSION_BATCH_DONE period=2mo batch=38/39 size=80 ok=80 miss=0 cumulative_ok=3040 cumulative_miss=0 elapsed=15.12s
+[2026-12-01T17:00:41Z] MONTHLY_EXCLUSION_BATCH_START period=2mo batch=39/39 size=28 accumulated_ok=3040 accumulated_miss=0
+[2026-12-01T17:00:48Z] MONTHLY_EXCLUSION_BATCH_DONE period=2mo batch=39/39 size=28 ok=28 miss=0 cumulative_ok=3068 cumulative_miss=0 elapsed=6.96s
