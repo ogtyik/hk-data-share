@@ -1,47 +1,114 @@
 {
-  "updated_at_utc": "2026-12-01T17:00:56.804979+00:00",
+  "updated_at_utc": "2026-12-14T11:34:15.434227+00:00",
   "sources": {
     "hkex_list_of_securities_xlsx": "https://www.hkex.com.hk/eng/services/trading/securities/securitieslists/ListOfSecurities.xlsx",
     "yahoo_finance_daily_bars": "yfinance"
   },
   "rules": {
-    "keep_categories": [
-      "Equity",
-      "Exchange Traded Products",
-      "Real Estate Investment Trusts"
-    ],
-    "exclude_subcategories": [
-      "Depositary Receipts",
-      "Trading Only Securities"
-    ],
-    "pre_scan_generated_exclusions": "30日平均成交額 < 1500萬港元，或 Yahoo 對不到 / 疑似已下市代號"
+    "universe_filter": "HKEX 名單：Equity / REIT（ETF 依 etf.include 開關）+ HKD 計價",
+    "pre_scan_generated_exclusions": "30日平均成交額門檻、K線新鮮度、最少有效交易日、取數失敗（兩輪確認）、手動排除",
+    "min_avg_turnover_30d_hkd": 15000000,
+    "window_days": 30,
+    "min_valid_days": 15,
+    "max_bar_age_days": 10,
+    "min_close_hkd": 0.0,
+    "etf_include": false,
+    "allow_stale_workbook": false,
+    "max_workbook_age_days": 45,
+    "confirm_runs": 2,
+    "market_data_period": "2mo",
+    "thresholds_source": "config/universe_hk.yaml"
   },
   "counts": {
-    "symbols": 3068,
-    "generated_exclusions": 2473,
-    "smallcap_symbols": 2441,
-    "missing_symbols": 32
+    "discovered": 3068,
+    "etf_excluded": 280,
+    "manual_exclusion": 0,
+    "gate_kept": 2788,
+    "avg_turnover_below_min_hkd": 2188,
+    "stale_bars": 0,
+    "insufficient_bars": 30,
+    "price_below_min_hkd": 0,
+    "no_price_data_confirmed": 0,
+    "pending": 11,
+    "tradeable": 559,
+    "generated_exclusions": 2218
+  },
+  "workbook": {
+    "source": "live",
+    "age_days": 0.0,
+    "allow_stale": false
+  },
+  "download": {
+    "requested": 2788,
+    "ok": 2777,
+    "missing": 11,
+    "missing_by_kind": {
+      "empty": 11,
+      "timeout": 0,
+      "error": 0
+    },
+    "failed_batches": 0,
+    "recovered_in_sub_batch": 0,
+    "recovered_in_rescue": 0,
+    "missing_ratio": 0.00395,
+    "last_bar_date_max": "2026-12-14"
+  },
+  "pending": {
+    "count": 11,
+    "symbols": [
+      "1129.HK",
+      "1326.HK",
+      "1863.HK",
+      "2627.HK",
+      "2965.HK",
+      "2975.HK",
+      "2976.HK",
+      "2977.HK",
+      "2983.HK",
+      "2987.HK",
+      "6119.HK"
+    ]
   },
   "files": {
     "hkex_ListOfSecurities.xlsx": {
-      "sha256": "486acf5bf2a7fa238e895be96ca605253acf19c7d852ba33081ebc0dd52cd110",
-      "bytes": 1344104
+      "sha256": "d6dfa8f9187214539c0148c2a8bdfc135210f6355d2d8d2d7bf70c5ceab24abb",
+      "bytes": 1344438
     },
     "hk_symbols.csv": {
-      "sha256": "3bcc6ec2a98ec91d509314a11a7a615f41d79cdc88f37cdd8e7abba53549f646",
-      "bytes": 207413
+      "sha256": "681b7c958ef95493ac35418c7b6e3cab693a5c8fa313a7edb4be8ead668e6d8b",
+      "bytes": 37069
+    },
+    "hk_universe_all.csv": {
+      "sha256": "7b9d9db2d639e2a47d75b11b1edbd0d7b8421e5c8fa9cbf7ebad20fbd9f8191f",
+      "bytes": 207465
     },
     "monthly_excluded_symbols.json": {
-      "sha256": "bacfa498c82f1c726d8ac908543772c9e2b253c59027a32dedcf4147c53d49d1",
-      "bytes": 803829
+      "sha256": "82a78ee96dd8743a2e00a243ef077085e987bc77661181567eeef37addfbc405",
+      "bytes": 818645
     },
     "monthly_excluded_symbols.csv": {
-      "sha256": "5fc3eddd310aa0eb21523534484c745a1ff9bf19d331390f4de1c521f5e1efbf",
-      "bytes": 264255
+      "sha256": "f156ada88254af0ecf10356c3b1a3ed9139fa3aeac163867e4e789acaf0cc564",
+      "bytes": 271852
     },
     "monthly_excluded_symbols.txt": {
-      "sha256": "9f4ca1eb032910713b0dc30a504de00f33c55e90600f86fa1eb5787a6e4ee7b7",
-      "bytes": 19784
+      "sha256": "a38ff890dc649288da1948370c1d6480699a87761dc685b048851e6fc5aaa0e6",
+      "bytes": 17744
+    },
+    "filter_decisions.csv": {
+      "sha256": "54eee93cca4feb2bd3a3f5088b54593834ed7c08c172c927aca24126edcfe120",
+      "bytes": 286626
+    },
+    "pending_symbols.json": {
+      "sha256": "d471eaf9dbbece4bbae9ae2c30c3f4e7ab99b8cdf8ef02b54ff7de3857c802a1",
+      "bytes": 2204
+    },
+    "etf_excluded.txt": {
+      "sha256": "2b2ca9be10a74229a70d30766622dedb6743b5489befade83af15cb56d5ca270",
+      "bytes": 2240
+    },
+    "etf_excluded.csv": {
+      "sha256": "ed86d148e251dbe1e5536a5a587488efa9b0070f7fed8f371234eee5997cec1a",
+      "bytes": 21640
     }
   }
 }
