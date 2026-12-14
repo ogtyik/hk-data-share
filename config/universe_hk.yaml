@@ -1,0 +1,56 @@
+# 港股股票池口径（唯一真源：ogtyik/hk-data-share）
+# 改这里就是在改口径，README 的「口径契约」一节列了每项的后果。
+universe:
+  hkex:
+    url: https://www.hkex.com.hk/eng/services/trading/securities/securitieslists/ListOfSecurities.xlsx
+    keep_categories:
+      - Equity
+      - Exchange Traded Products
+      - Real Estate Investment Trusts
+    exclude_subcategories:
+      - Depositary Receipts
+      - Trading Only Securities
+    currency: HKD
+    # 下载 HKEX 名单失败时是否允许复用旧 xlsx。false = 宁可整轮失败，也不发旧名单。
+    allow_stale_workbook: false
+    max_workbook_age_days: 45
+
+  etf:
+    # ETF/ETP 开关：false = 池里不含 ETF（默认）
+    include: false
+
+  liquidity:
+    # 30 日平均成交额门槛（HKD）。1500 万 ≈ 单日 1500 万港币成交，能进能出。
+    min_avg_turnover_30d_hkd: 15000000
+    window_days: 30
+    min_valid_days: 15
+    # 最后一根 K 线距今超过这么多自然日 → stale，不参与当月扫描
+    max_bar_age_days: 10
+
+  price:
+    # 0 = 关闭。港股细价股多，默认不设价格门槛；设成 1.0 就会剔掉 1 港元以下
+    min_close_hkd: 0.0
+
+  quality:
+    bars_batch: 60
+    bars_hard_timeout_s: 30
+    bars_inner_timeout_s: 15
+    bars_retries: 2
+    bars_backoff_s: [5, 20, 60]
+    bars_sub_batch: 10
+    bars_sub_attempts: 2
+    bars_rescue_batch: 1
+    bars_rescue_attempts: 2
+    bars_rescue_pause_s: 5.0
+    batch_pause_s: [0.15, 0.4]
+    # 缺失比例闸：超过就整轮失败，不产出新池子（样本 < min_missing_sample 时不判）
+    max_missing_ratio: 0.05
+    min_missing_sample: 20
+
+  missing:
+    # 取不到行情要连续几轮才写永久排除；1 轮 = 退回「一次失误就踢掉」的老毛病
+    confirm_runs: 2
+
+paths:
+  universe_dir: data/universe
+  config_dir: config

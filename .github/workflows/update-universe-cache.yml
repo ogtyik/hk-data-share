@@ -2,15 +2,25 @@ name: update-universe-cache-hk
 
 on:
   workflow_dispatch:
+    inputs:
+      force_refresh:
+        description: "忽略 25 天新鲜度检查，强制重跑"
+        type: boolean
+        default: true
   schedule:
     - cron: '0 1 1 * *'
 
 permissions:
   contents: write
 
+concurrency:
+  group: update-universe-cache-hk
+  cancel-in-progress: false
+
 jobs:
   update-cache:
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -28,15 +38,39 @@ jobs:
           python -m pip install --upgrade pip
           python -m pip install -r requirements.txt
 
+      - name: Verify runtime deps
+        run: |
+          python -c "import importlib; [print(m, getattr(importlib.import_module(m), '__version__', 'n/a')) for m in ('yaml', 'pandas', 'numpy', 'openpyxl', 'yfinance')]"
+
+      - name: Offline self-checks
+        run: python -m unittest discover -s tests -p "test_offline.py" -v
+
       - name: Update HK universe cache and monthly exclusion files
-        run: python scripts/update_symbol_universe.py
+        env:
+          FORCE_REFRESH: ${{ github.event.inputs.force_refresh }}
+        run: |
+          set -euo pipefail
+          ARGS="--config config/universe_hk.yaml"
+          if [ "${FORCE_REFRESH}" = "false" ]; then
+            ARGS="$ARGS --skip-if-fresh-days 25"
+          fi
+          python scripts/update_symbol_universe.py $ARGS
+
+      - name: Upload logs on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hk-universe-logs
+          path: .tmp/universe_update/
+          if-no-files-found: ignore
+          retention-days: 14
 
       - name: Commit and push if changed
         shell: bash
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data/universe config/exclude_symbols.txt
+          git add data/universe config/exclude_symbols.txt config/universe_hk.yaml
           if git diff --cached --quiet; then
             echo 'No universe cache changes to commit.'
             exit 0
